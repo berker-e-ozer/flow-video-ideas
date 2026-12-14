@@ -104,9 +104,9 @@ Promptları **İngilizce** yaz (Veo İngilizcede daha iyi sonuç veriyor). Sıra
 **[Çekim tipi/kamera] + [Özne] + [Eylem] + [Mekân] + [Işık] + [Stil] + [Ses]**
 
 Her prompt'un sonuna sabit stil bloğunu ekle:
-> `Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, deep natural earthy colors, vertical 9:16, no text, no logos, no subtitles.`
+> `Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, true-to-life natural colors, vertical 9:16, no text, no logos, no subtitles.`
 
-> **Salça sahneleri için:** "glossy", "saturated", "sauce" kelimelerini kullanma; Veo bunları sulu sos yapıyor. Salçayı şöyle tarif et: *very dark brick-red, almost burgundy, matte, thick like soft modeling clay, fine grainy texture, holds sharp ridges.* En garantili yol: kendi salçanın fotoğrafını **Frames to Video**'da ilk kare olarak vermek.
+> **Salça sahneleri için:** "glossy", "saturated", "sauce" kelimelerini kullanma; Veo bunları sulu sos yapıyor. "Clay", "grainy", "burgundy", "earthy", "sun-dried" kelimelerini de kullanma; bu kez çiğ köfteye benziyor. Almacı salçası (%38 brix): *deep vivid tomato red, crimson, smooth and creamy, very dense and compact, soft satin sheen, holds the swirl marks of the spoon; no grains, no crumbs, not brown, not runny.* En garantili yol: Shopify'daki ürün fotoğrafını (kasede, kaşık izli salça) **Frames to Video**'da ilk kare olarak vermek.
 
 ---
 
@@ -133,17 +133,17 @@ Her video için ortak kurallar:
 
 *Sahne 1 (Text to Video, 8 sn; ilk 3 sn'yi kullan):*
 ```
-Extreme macro close-up, slow motion. A wooden spoon holds a dense, stiff lump of traditional homemade Turkish sun-dried tomato paste: very dark brick-red, almost burgundy, matte surface with only a faint thin film of oil, thick like soft modeling clay, fine grainy texture, sharp ridges and spoon marks. The spoon slowly turns completely upside down; the stiff paste stays firmly stuck to the spoon and does not move or drip at all. Below, a rustic clay bowl holds a sculpted mound of the same stiff paste with sharp cut edges. Warm window light from the left, dark walnut wooden table, dried red peppers blurred in the background. Sound: quiet kitchen ambience. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, deep natural earthy colors, vertical 9:16, no text, no logos, no subtitles.
+Extreme macro close-up, slow motion. A wooden spoon holds a heaped spoonful of thick Turkish tomato paste: deep vivid tomato red, crimson, smooth and creamy, very dense and compact, soft satin sheen, holding the swirl marks of the spoon; no grains, no crumbs, not brown, not runny. The spoon slowly turns completely upside down; the dense paste stays stuck to the spoon and does not drip at all. Below, a rustic ceramic bowl filled with the same smooth red paste, its surface showing soft spoon swirls. Warm window light from the left, dark walnut wooden table, dried red peppers blurred in the background. Sound: quiet kitchen ambience. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, true-to-life natural colors, vertical 9:16, no text, no logos, no subtitles.
 ```
 
 *Sahne 2 (Text to Video, 6 sn):*
 ```
-Top-down shot of two identical white ceramic bowls side by side on a rustic wooden table. Left bowl: thin, watery, pale orange-red paste that spreads flat. Right bowl: very stiff, dark brick-red to burgundy, matte homemade paste with a fine grainy texture, thick like soft clay, piled in a tall sculpted mound. A spoon cuts into the right bowl and leaves a deep, sharp-edged trench that holds its shape. Neutral, honest lighting. No packaging visible. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, vertical 9:16, no text, no logos, no subtitles.
+Top-down shot of two identical white ceramic bowls side by side on a rustic wooden table. Left bowl: thin, watery, pale orange-red paste that spreads flat. Right bowl: thick Turkish tomato paste: deep vivid tomato red, crimson, smooth and creamy, very dense and compact, soft satin sheen, holding the swirl marks of the spoon; no grains, no crumbs, not brown, not runny, piled high. A spoon drags through the right bowl and leaves a deep, clean trench that holds its shape. Neutral, honest lighting. No packaging visible. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, vertical 9:16, no text, no logos, no subtitles.
 ```
 
 *Sahne 3 (Text to Video, 8 sn):*
 ```
-Close-up of a copper pan on a gas flame. A dense, clay-like spoonful of dark brick-red homemade pepper paste drops into sizzling melted butter and slowly melts, a woman's hand stirs it with a wooden spoon, rich red oil blooms, steam rises in warm backlight. Cut-in feel: a piece of crusty village bread is dipped into the red sauce. Home kitchen in Gaziantep, Turkish tiles in soft focus. Sound: loud sizzle, wooden spoon on copper. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, deep natural earthy colors, vertical 9:16, no text, no logos, no subtitles.
+Close-up of a copper pan on a gas flame. A dense spoonful of smooth, deep red pepper paste with a satin sheen drops into sizzling melted butter and slowly melts, a woman's hand stirs it with a wooden spoon, rich red oil blooms, steam rises in warm backlight. Cut-in feel: a piece of crusty village bread is dipped into the red sauce. Home kitchen in Gaziantep, Turkish tiles in soft focus. Sound: loud sizzle, wooden spoon on copper. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, true-to-life natural colors, vertical 9:16, no text, no logos, no subtitles.
 ```
 
 ---
@@ -169,12 +169,12 @@ Slow descending aerial shot over flat rooftops of an old stone city in southeast
 
 *Sahne 2 (Ingredients to Video, 8 sn; ingredient: senin üreteceğin "Antepli kadın" karakter görseli):*
 ```
-Medium close-up. A middle-aged Turkish woman with a floral headscarf, sleeves rolled up, sits on a low stool in a sunlit stone courtyard, deftly removing stems from a mountain of fresh red peppers, then tipping a basin of chopped peppers into a huge copper cauldron. Genuine, unposed, documentary. Golden hour light. Sound: peppers rustling, metal basin, women chatting softly in the background. Shot on 35mm, shallow depth of field, deep natural earthy colors, vertical 9:16, no text, no subtitles.
+Medium close-up. A middle-aged Turkish woman with a floral headscarf, sleeves rolled up, sits on a low stool in a sunlit stone courtyard, deftly removing stems from a mountain of fresh red peppers, then tipping a basin of chopped peppers into a huge copper cauldron. Genuine, unposed, documentary. Golden hour light. Sound: peppers rustling, metal basin, women chatting softly in the background. Shot on 35mm, shallow depth of field, true-to-life natural colors, vertical 9:16, no text, no subtitles.
 ```
 
 *Sahne 3 (Text to Video, 8 sn):*
 ```
-Close-up of a weathered hand slowly spreading and turning thick paste on a large round metal tray with a long wooden paddle, under bright direct sunlight on a rooftop. The paste is dark brick-red, matte, dense and stiff like soft clay, with a slightly dried darker crust on top; the paddle leaves sharp ridges. Slow, satisfying movement. Sound: soft scraping of wood on metal, distant birds. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, vertical 9:16, no text, no logos, no subtitles.
+Close-up of a weathered hand slowly spreading and turning thick paste on a large round metal tray with a long wooden paddle, under bright direct sunlight on a rooftop. The paste is deep vivid red, smooth, dense and creamy with a soft satin sheen; the paddle leaves clean swirls that hold their shape. Slow, satisfying movement. Sound: soft scraping of wood on metal, distant birds. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, vertical 9:16, no text, no logos, no subtitles.
 ```
 
 ---
