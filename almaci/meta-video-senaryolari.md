@@ -74,7 +74,7 @@ Google, **5 Aralık 2026'da Veo 3.1 Fast ve Quality'yi Flow'dan kaldırdı.** Fl
 | Model | Çözünürlük | Uzunluk | Ne zaman |
 |---|---|---|---|
 | **Veo 3.1 Lite** | 720p | 8 sn | Promptla tek seferlik sahneler, ses dahil |
-| **Omni Flash 1.2** | 360p (ücretli planla 1080p'ye büyütülür) | Plana göre 10-15 sn | Sohbetle düzenlenebilir klipler; doku ve kıvam düzeltmesi için ideal |
+| **Omni Flash 1.2** | 720p (ücretli planla 1080p'ye büyütülür) | Plana göre 10-15 sn | **Başlangıç karesi (start frame) seçilebiliyor.** Gerçek ürünün göründüğü tüm sahnelerde bunu kullan |
 
 Veo 3.1 tam kalite (1080p/4K) artık sadece Gemini API veya Vertex AI üzerinden kullanılabiliyor, saniye başına ücretli.
 
@@ -94,10 +94,11 @@ Veo 3.1 tam kalite (1080p/4K) artık sadece Gemini API veya Vertex AI üzerinden
 ### İş akışı
 1. **Varlıkları hazırla (30 dk):** Kavanoz salça (beyaz fon), pul biber paketi, fıstık kutusu, varsa dükkân ve usta fotoğrafı, logo.
 2. **Karakter görselini sabitle:** Flow'da ya da Imagen'de önce bir karakter görseli üret (ör. "60 yaşında Antepli usta"). Bu görseli tüm sahnelerde Ingredient olarak kullan; böylece yüz değişmez.
-3. **Taslakları Veo 3.1 Lite ile üret:** Her sahne için x2-x4 varyasyon al, en iyisini seç.
-4. **Kıvam ya da doku tutmazsa Omni Flash 1.2'de sohbetle düzelt** ("salçayı daha koyu, mat ve katı yap" gibi). Ücretli plandaysan 1080p'ye büyüt.
-5. **Kurgu:** Kliplerini editörüne al. Ekran yazısı + altyazı + seslendirme + son 2-3 sn gerçek packshot + CTA kartı.
-6. **Export:** 9:16 1080×1920 (Reels/Stories) ve 4:5 1080×1350 (Feed). Toplam süre 15-24 sn.
+3. **Ürün sahneleri → Omni Flash 1.2 + başlangıç karesi:** Görseli *Medya → İsteme ekle* ile prompta ekle ve başlangıç karesi olarak seç. Prompt sadece hareketi ve kamerayı tarif etsin; ürünün rengini ve dokusunu yeniden tarif etme, görselden alsın. Veo 3.1 Lite'ta başlangıç karesi seçeneği çıkmıyor.
+4. **Ürünsüz atmosfer sahneleri → Veo 3.1 Lite:** Sadece promptla üretilebilir (dam, çarşı, sofra gibi).
+5. **x4 üret, baştan sona izle:** Ortasında arka planı ya da etiketi değiştiren varyasyonları ele. Ücretli plandaysan seçtiğini 1080p'ye büyüt.
+6. **Kurgu:** Kliplerini editörüne al. Ekran yazısı + altyazı + seslendirme + son 2-3 sn gerçek packshot + CTA kartı.
+7. **Export:** 9:16 1080×1920 (Reels/Stories) ve 4:5 1080×1350 (Feed). Toplam süre 15-24 sn.
 
 ### Prompt yazım kuralı
 Promptları **İngilizce** yaz (Veo İngilizcede daha iyi sonuç veriyor). Sırası:
@@ -131,10 +132,12 @@ Her video için ortak kurallar:
 
 **Flow promptları:**
 
-*Sahne 1 (Text to Video, 8 sn; ilk 3 sn'yi kullan):*
+*Sahne 1 (Omni Flash 1.2 + başlangıç karesi, 10 sn; ilk 3-4 sn'yi kullan):*
+Başlangıç karesi: Shopify'daki `domates-salcasi-2` fotoğrafı (seramik kasede salça, gümüş kaşık, arkada bulanık 1929 kutusu). ✅ Test edildi: tutarlı sonuç veriyor.
 ```
-Extreme macro close-up, slow motion. A wooden spoon holds a heaped spoonful of thick Turkish tomato paste: deep vivid tomato red, crimson, smooth and creamy, very dense and compact, soft satin sheen, holding the swirl marks of the spoon; no grains, no crumbs, not brown, not runny. The spoon slowly turns completely upside down; the dense paste stays stuck to the spoon and does not drip at all. Below, a rustic ceramic bowl filled with the same smooth red paste, its surface showing soft spoon swirls. Warm window light from the left, dark walnut wooden table, dried red peppers blurred in the background. Sound: quiet kitchen ambience. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, true-to-life natural colors, vertical 9:16, no text, no logos, no subtitles.
+Slow motion macro, static camera with a very slow push-in. The vintage silver spoon lifts a heaped scoop of the thick tomato paste out of the ceramic bowl, then slowly turns completely upside down; the dense paste stays stuck to the spoon and does not drip. Keep the exact color, texture and lighting of the paste, the bowl, the wooden board and the bright white background from the reference image. The background stays softly blurred. Sound: quiet kitchen ambience. Vertical 9:16, no text, no new logos.
 ```
+Alternatif: Bu 3 saniyelik çekimi telefonla gerçek salçayla kendin çek. Hook'ta gerçek görüntü daha inandırıcı olur.
 
 *Sahne 2 (Text to Video, 6 sn):*
 ```
