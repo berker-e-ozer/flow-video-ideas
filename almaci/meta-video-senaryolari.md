@@ -125,7 +125,7 @@ Her video için ortak kurallar:
 
 | Sn | Görüntü | Ekran yazısı | Seslendirme |
 |---|---|---|---|
-| 0-3 | Kaşık dolusu koyu kırmızı salça ters çevriliyor, salça kaşıktan **düşmüyor** | "Kaşığı ters çevirdik…" | (ses efekti) |
+| 0-3 | Gümüş kaşık kâseden yoğun salçayı alıyor; kaşıktaki salça şeklini koruyor, kâsede kaşık izi kalıyor | "Kaşık izini nasıl tutuyor, bak 👀" | (ses efekti) |
 | 3-8 | İki kâse yan yana: solda sulu, açık renkli salça; sağda koyu, parlak, yoğun salça | "Market salçası vs. memleket salçası" | "Salçanın kalitesini kıvamı söyler." |
 | 8-16 | Salça tavada tereyağıyla kavruluyor, buhar yükseliyor, ekmek banılıyor | "Katkısız · Koruyucusuz · Yeni Sezon" | "Antep'te yazın, mevsiminde yapılır. İçinde salçadan başka bir şey yok." |
 | 16-20 | **Gerçek packshot:** Domates + Biber Salça kavanozları | "4,61 ★ · 626 yorum · Marketten değil, memleketten" | "Almacı Pazarı. 1929'dan beri." |
@@ -133,13 +133,25 @@ Her video için ortak kurallar:
 **Flow promptları:**
 
 *Sahne 1 (Omni Flash 1.2 + başlangıç karesi, 10 sn; ilk 3-4 sn'yi kullan):*
-Başlangıç karesi: Shopify'daki `domates-salcasi-2` fotoğrafı (seramik kasede salça, gümüş kaşık, arkada bulanık 1929 kutusu). ✅ Test edildi: tutarlı sonuç veriyor.
+Başlangıç karesi: Shopify'daki `domates-salcasi-2` fotoğrafı (seramik kasede salça, gümüş kaşık, arkada bulanık 1929 kutusu). ✅ Test edildi: Omni ile tutarlı sonuç veriyor (seçilen klip: `552f787b`). Arkadaki "1929" yazısı birkaç saniye sonra bozulabiliyor; kurguda arka planı biraz daha bulanıklaştır ya da hafif kırp. Varyasyonları sonuna kadar izle; salçanın kaşıktan düşüp kaşığın yeniden dolduğu klipleri ele.
 ```
-Slow motion macro, static camera with a very slow push-in. The vintage silver spoon lifts a heaped scoop of the thick tomato paste out of the ceramic bowl, then slowly turns completely upside down; the dense paste stays stuck to the spoon and does not drip. Keep the exact color, texture and lighting of the paste, the bowl, the wooden board and the bright white background from the reference image. The background stays softly blurred. Sound: quiet kitchen ambience. Vertical 9:16, no text, no new logos.
+Slow motion macro, static camera with a very slow push-in. The vintage silver spoon lifts a heaped scoop of the thick tomato paste out of the ceramic bowl and slowly tilts it toward the camera; the dense paste keeps its shape on the spoon, and a deep, clean spoon mark stays in the paste in the bowl. Keep the exact color, texture and lighting of the paste, the bowl, the wooden board and the bright white background from the reference image. The background stays softly blurred. Sound: quiet kitchen ambience. Vertical 9:16, no text, no new logos.
 ```
 Alternatif: Bu 3 saniyelik çekimi telefonla gerçek salçayla kendin çek. Hook'ta gerçek görüntü daha inandırıcı olur.
 
-*Sahne 2 (Text to Video, 6 sn):*
+> ⚠️ Hook "kaşık ters çevrilince düşmüyor" değil, **"kaşık izini tutuyor"**. AI ile gerçek ürünün yapamayacağı bir şeyi göstermek yanıltıcı reklam olur.
+
+*Sahne 2 (karşılaştırma, ~6 sn)*
+
+**Seçenek 1 (önerilen): Gerçek çekim.** Marketten ucuz bir salça al, iki kâseye koy, telefonla yukarıdan çek. Market salçasının markası görünmesin.
+
+**Seçenek 2: Omni Flash 1.2 + başlangıç karesi** (`domates-salcasi-2`). Ürünü yeniden tarif etme; renk ve doku görselden gelsin.
+```
+Start exactly on the reference image. The camera slowly pulls back and pans slightly to the left, revealing a second, similar white ceramic bowl on the same wooden board, filled with a thin, watery, pale orange tomato paste that lies flat and runny. The silver spoon drags through the watery paste, which flows back and fills the trench right away. Then the spoon drags through the original thick red paste, leaving a deep, clean spoon mark that holds its shape. Keep the exact color, texture and lighting of the original paste, bowl, wooden board and bright blurred background from the reference image. No labels or packaging on the second bowl. Sound: quiet kitchen ambience, soft spoon sounds. Vertical 9:16, no text, no new logos.
+```
+Tutmazsa: Klibi iki parçaya böl. Önce sadece sulu kâseyi Veo 3.1 Lite ile, aynı beyaz fon ve ahşap altlıkla üret; sonra kurguda iki klibi yan yana (bölünmüş ekran) koy.
+
+**Seçenek 3 (eski, sadece promptla; renk tutmadı, önerilmez):**
 ```
 Top-down shot of two identical white ceramic bowls side by side on a rustic wooden table. Left bowl: thin, watery, pale orange-red paste that spreads flat. Right bowl: thick Turkish tomato paste: deep vivid tomato red, crimson, smooth and creamy, very dense and compact, soft satin sheen, holding the swirl marks of the spoon; no grains, no crumbs, not brown, not runny, piled high. A spoon drags through the right bowl and leaves a deep, clean trench that holds its shape. Neutral, honest lighting. No packaging visible. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, vertical 9:16, no text, no logos, no subtitles.
 ```
