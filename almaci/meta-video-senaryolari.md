@@ -68,7 +68,17 @@
 
 ## 3. Google Flow ile üretim: Adım adım
 
-### Flow'daki araçlar (Veo 3.1)
+### Flow'daki modeller (Aralık 2026 itibarıyla)
+Google, **5 Aralık 2026'da Veo 3.1 Fast ve Quality'yi Flow'dan kaldırdı.** Flow'da artık sadece iki video modeli var. Bu durum planla ilgili değil, tüm kullanıcılar için böyle:
+
+| Model | Çözünürlük | Uzunluk | Ne zaman |
+|---|---|---|---|
+| **Veo 3.1 Lite** | 720p | 8 sn | Promptla tek seferlik sahneler, ses dahil |
+| **Omni Flash 1.2** | 360p (ücretli planla 1080p'ye büyütülür) | Plana göre 10-15 sn | Sohbetle düzenlenebilir klipler; doku ve kıvam düzeltmesi için ideal |
+
+Veo 3.1 tam kalite (1080p/4K) artık sadece Gemini API veya Vertex AI üzerinden kullanılabiliyor, saniye başına ücretli.
+
+### Flow'daki araçlar
 | Araç | Ne işe yarar | Ne zaman kullanılır |
 |---|---|---|
 | **Text to Video** | Sadece prompt ile klip | Atmosfer ve B-roll |
@@ -77,15 +87,15 @@
 | **Extend** | Klibi devam ettirme | Uzun tek plan |
 | **Scenebuilder** | Klipleri arka arkaya dizme | Kaba kurgu |
 
-- **Klip uzunluğu:** 4, 6 veya 8 saniye. Referans görsel kullanınca 8 saniye.
+- **Klip uzunluğu:** Veo 3.1 Lite'ta 8 saniye. Omni Flash'ta plana göre 10-15 saniye.
 - **Format:** Native **9:16** destekleniyor. Reels ve Stories için ana formatın bu.
 - **Ses:** Veo 3.1 senkron ses üretir (ortam sesi, efekt, diyalog). Türkçe diyalog kalitesi değişken; önce test et. Güvenli yol: Veo'dan sadece ortam sesi al, seslendirmeyi kendin kaydet.
 
 ### İş akışı
 1. **Varlıkları hazırla (30 dk):** Kavanoz salça (beyaz fon), pul biber paketi, fıstık kutusu, varsa dükkân ve usta fotoğrafı, logo.
 2. **Karakter görselini sabitle:** Flow'da ya da Imagen'de önce bir karakter görseli üret (ör. "60 yaşında Antepli usta"). Bu görseli tüm sahnelerde Ingredient olarak kullan; böylece yüz değişmez.
-3. **Taslakları "Fast" modda üret:** Her sahne için 2-4 varyasyon al, en iyisini seç.
-4. **Seçtiğin sahneleri "Quality" modda yeniden üret.**
+3. **Taslakları Veo 3.1 Lite ile üret:** Her sahne için x2-x4 varyasyon al, en iyisini seç.
+4. **Kıvam ya da doku tutmazsa Omni Flash 1.2'de sohbetle düzelt** ("salçayı daha koyu, mat ve katı yap" gibi). Ücretli plandaysan 1080p'ye büyüt.
 5. **Kurgu:** Kliplerini editörüne al. Ekran yazısı + altyazı + seslendirme + son 2-3 sn gerçek packshot + CTA kartı.
 6. **Export:** 9:16 1080×1920 (Reels/Stories) ve 4:5 1080×1350 (Feed). Toplam süre 15-24 sn.
 
@@ -94,7 +104,9 @@ Promptları **İngilizce** yaz (Veo İngilizcede daha iyi sonuç veriyor). Sıra
 **[Çekim tipi/kamera] + [Özne] + [Eylem] + [Mekân] + [Işık] + [Stil] + [Ses]**
 
 Her prompt'un sonuna sabit stil bloğunu ekle:
-> `Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, rich saturated reds, vertical 9:16, no text, no logos, no subtitles.`
+> `Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, deep natural earthy colors, vertical 9:16, no text, no logos, no subtitles.`
+
+> **Salça sahneleri için:** "glossy", "saturated", "sauce" kelimelerini kullanma; Veo bunları sulu sos yapıyor. Salçayı şöyle tarif et: *very dark brick-red, almost burgundy, matte, thick like soft modeling clay, fine grainy texture, holds sharp ridges.* En garantili yol: kendi salçanın fotoğrafını **Frames to Video**'da ilk kare olarak vermek.
 
 ---
 
@@ -121,17 +133,17 @@ Her video için ortak kurallar:
 
 *Sahne 1 (Text to Video, 8 sn; ilk 3 sn'yi kullan):*
 ```
-Extreme close-up, slow motion. A wooden spoon heaped with thick, glossy, deep-red Turkish tomato paste is slowly turned upside down above a rustic ceramic bowl. The paste is so dense it clings to the spoon and does not fall. Warm window light from the left, dark walnut wooden table, a few dried red peppers blurred in the background. Satisfying, tactile food macro. Sound: quiet kitchen ambience, a soft wooden tap. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, rich saturated reds, vertical 9:16, no text, no logos, no subtitles.
+Extreme macro close-up, slow motion. A wooden spoon holds a dense, stiff lump of traditional homemade Turkish sun-dried tomato paste: very dark brick-red, almost burgundy, matte surface with only a faint thin film of oil, thick like soft modeling clay, fine grainy texture, sharp ridges and spoon marks. The spoon slowly turns completely upside down; the stiff paste stays firmly stuck to the spoon and does not move or drip at all. Below, a rustic clay bowl holds a sculpted mound of the same stiff paste with sharp cut edges. Warm window light from the left, dark walnut wooden table, dried red peppers blurred in the background. Sound: quiet kitchen ambience. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, deep natural earthy colors, vertical 9:16, no text, no logos, no subtitles.
 ```
 
 *Sahne 2 (Text to Video, 6 sn):*
 ```
-Top-down shot of two identical white ceramic bowls side by side on a rustic wooden table. Left bowl: thin, watery, pale orange-red paste that spreads flat. Right bowl: very thick, dark brick-red, glossy paste holding its shape in a peak. A spoon drags through the right bowl leaving a deep, clean trench. Neutral, honest lighting. No packaging visible. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, vertical 9:16, no text, no logos, no subtitles.
+Top-down shot of two identical white ceramic bowls side by side on a rustic wooden table. Left bowl: thin, watery, pale orange-red paste that spreads flat. Right bowl: very stiff, dark brick-red to burgundy, matte homemade paste with a fine grainy texture, thick like soft clay, piled in a tall sculpted mound. A spoon cuts into the right bowl and leaves a deep, sharp-edged trench that holds its shape. Neutral, honest lighting. No packaging visible. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, vertical 9:16, no text, no logos, no subtitles.
 ```
 
 *Sahne 3 (Text to Video, 8 sn):*
 ```
-Close-up of a copper pan on a gas flame. A spoonful of thick red pepper paste drops into sizzling melted butter, a woman's hand stirs it with a wooden spoon, rich red oil blooms, steam rises in warm backlight. Cut-in feel: a piece of crusty village bread is dipped into the red sauce. Home kitchen in Gaziantep, Turkish tiles in soft focus. Sound: loud sizzle, wooden spoon on copper. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, rich saturated reds, vertical 9:16, no text, no logos, no subtitles.
+Close-up of a copper pan on a gas flame. A dense, clay-like spoonful of dark brick-red homemade pepper paste drops into sizzling melted butter and slowly melts, a woman's hand stirs it with a wooden spoon, rich red oil blooms, steam rises in warm backlight. Cut-in feel: a piece of crusty village bread is dipped into the red sauce. Home kitchen in Gaziantep, Turkish tiles in soft focus. Sound: loud sizzle, wooden spoon on copper. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, deep natural earthy colors, vertical 9:16, no text, no logos, no subtitles.
 ```
 
 ---
@@ -157,12 +169,12 @@ Slow descending aerial shot over flat rooftops of an old stone city in southeast
 
 *Sahne 2 (Ingredients to Video, 8 sn; ingredient: senin üreteceğin "Antepli kadın" karakter görseli):*
 ```
-Medium close-up. A middle-aged Turkish woman with a floral headscarf, sleeves rolled up, sits on a low stool in a sunlit stone courtyard, deftly removing stems from a mountain of glossy red peppers, then tipping a basin of chopped peppers into a huge copper cauldron. Genuine, unposed, documentary. Golden hour light. Sound: peppers rustling, metal basin, women chatting softly in the background. Shot on 35mm, shallow depth of field, rich saturated reds, vertical 9:16, no text, no subtitles.
+Medium close-up. A middle-aged Turkish woman with a floral headscarf, sleeves rolled up, sits on a low stool in a sunlit stone courtyard, deftly removing stems from a mountain of fresh red peppers, then tipping a basin of chopped peppers into a huge copper cauldron. Genuine, unposed, documentary. Golden hour light. Sound: peppers rustling, metal basin, women chatting softly in the background. Shot on 35mm, shallow depth of field, deep natural earthy colors, vertical 9:16, no text, no subtitles.
 ```
 
 *Sahne 3 (Text to Video, 8 sn):*
 ```
-Close-up of a weathered hand slowly stirring thick red paste spread on a large round metal tray with a long wooden paddle, under bright direct sunlight on a rooftop. The paste is glossy and dense, slow satisfying movement, tiny reflections of sun. Sound: soft scraping of wood on metal, distant birds. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, vertical 9:16, no text, no logos, no subtitles.
+Close-up of a weathered hand slowly spreading and turning thick paste on a large round metal tray with a long wooden paddle, under bright direct sunlight on a rooftop. The paste is dark brick-red, matte, dense and stiff like soft clay, with a slightly dried darker crust on top; the paddle leaves sharp ridges. Slow, satisfying movement. Sound: soft scraping of wood on metal, distant birds. Shot on 35mm, warm natural light, shallow depth of field, authentic documentary food style, vertical 9:16, no text, no logos, no subtitles.
 ```
 
 ---
@@ -283,7 +295,7 @@ Macro slow motion. Sun-dried deep red peppers fed into a traditional stone mill;
 - [ ] Dükkân ve aile fotoğrafları (Senaryo 3 için, varsa)
 - [ ] Gerçek analiz belgesi fotoğrafı (Senaryo 5)
 - [ ] 3 karakter görseli: usta, Antepli kadın, gurbetçi kadın
-- [ ] Her sahne Fast modda 2-4 varyasyon, sonra Quality modda final
+- [ ] Her sahne Veo 3.1 Lite ile 2-4 varyasyon; gerekirse Omni Flash 1.2 ile düzeltme ve 1080p büyütme
 - [ ] Ekran yazıları + altyazı (sessiz izlemede okunur boyut, güvenli alan: alttan ve üstten %14 boş bırak)
 - [ ] Son kart: logo + URL + ücretsiz kargo
 - [ ] Senaryo 2 ve 5'teki iddiaları üretim ekibiyle doğrula
